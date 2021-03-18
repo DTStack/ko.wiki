@@ -18,10 +18,9 @@ The last quarter we will focus on fix bugs and enhance functions that from commu
 ## Details
 The below lists will help you understand what we will do in the future.
 ### Q1:Rules & Research
-- [ ] Support eslint and prettier
-- [ ] Support jest and add testings
-- [ ] Add github actions
-- [ ] Research if git hooks tools can be integrated in ko-script and it's cost
+- [x] Support eslint and prettier
+- [x] Add github actions
+- [x] Research if git hooks tools can be integrated in ko-script and it's cost
 - [ ] Research webpack 5 and it's new features, traps and advantages
 ### Q2:Integrate & Update
 - [ ] Upgrade webpack to version 5 combine with it's ecosystem
@@ -29,7 +28,7 @@ The below lists will help you understand what we will do in the future.
 - [ ] Update ko-script's ecosystem,include ko scaffolds and so on
 - [ ] Integrated with dtstack project, fixed bugs
 - [ ] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
-- [ ] Unit test
+- [ ] Unit test & sonar 
 - [ ] Support more funny features
 ### Q3: Simpler & Stronger
 - [ ] React & Vue framework's specific plugins & loaders should be installed after choose
