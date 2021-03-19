@@ -24,7 +24,7 @@ The below lists will help you understand what we will do in the future.
 - [ ] Research webpack 5 and it's new features, traps and advantages
 ### Q2:Integrate & Update
 - [ ] Upgrade webpack to version 5 combine with it's ecosystem
-- [ ] Migrate ko-babel-app into ko-script(or not?)
+- [ ] Migrate [ko-babel-app](https://github.com/dtux-kangaroo/ko-create-app/tree/master/packages/ko-babel-app) into ko-script(or not?)
 - [ ] Update ko-script's ecosystem,include ko scaffolds and so on
 - [ ] Integrated with dtstack project, fixed bugs
 - [ ] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
