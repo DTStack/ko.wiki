@@ -21,10 +21,10 @@ The below lists will help you understand what we will do in the future.
 - [x] Support eslint and prettier
 - [x] Add github actions
 - [x] Research if git hooks tools can be integrated in ko-script and it's cost
-- [ ] Research webpack 5 and it's new features, traps and advantages
+- [x] Research webpack 5 and it's new features, traps and advantages
 ### Q2:Integrate & Update
-- [ ] Upgrade webpack to version 5 combine with it's ecosystem
-- [ ] Migrate [ko-babel-app](https://github.com/dtux-kangaroo/ko-create-app/tree/master/packages/ko-babel-app) into ko-script(or not?)
+- [x] Upgrade webpack to version 5 combine with it's ecosystem
+- [x] Migrate [ko-babel-app](https://github.com/dtux-kangaroo/ko-create-app/tree/master/packages/ko-babel-app) into ko-script(or not?)
 - [ ] Update ko-script's ecosystem,include ko scaffolds and so on
 - [ ] Integrated with dtstack project, fixed bugs
 - [ ] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
