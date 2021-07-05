@@ -25,10 +25,10 @@ The below lists will help you understand what we will do in the future.
 ### Q2:Integrate & Update
 - [x] Upgrade webpack to version 5 combine with it's ecosystem
 - [x] Migrate [ko-babel-app](https://github.com/dtux-kangaroo/ko-create-app/tree/master/packages/ko-babel-app) into ko-script(or not?)
-- [ ] Update ko-script's ecosystem,include ko scaffolds and so on
-- [ ] Integrated with dtstack project, fixed bugs
+- [x] Update ko-script's ecosystem,include ko scaffolds and so on
+- [x] Integrated with dtstack project, fixed bugs
 - [ ] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
-- [ ] Unit test & sonar 
+- [x] Unit test & sonar 
 - [ ] Support more funny features
 ### Q3: Simpler & Stronger
 - [ ] React & Vue framework's specific plugins & loaders should be installed after choose
