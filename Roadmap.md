@@ -27,15 +27,15 @@ The below lists will help you understand what we will do in the future.
 - [x] Migrate [ko-babel-app](https://github.com/dtux-kangaroo/ko-create-app/tree/master/packages/ko-babel-app) into ko-script(or not?)
 - [x] Update ko-script's ecosystem,include ko scaffolds and so on
 - [x] Integrated with dtstack project, fixed bugs
-- [ ] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
+- [x] Use [esbuild](https://esbuild.github.io/) to speed up build process(choosable)
 - [x] Unit test & sonar 
-- [ ] Support more funny features
+- [x] Support more funny features
 ### Q3: Simpler & Stronger
 - [ ] React & Vue framework's specific plugins & loaders should be installed after choose
-- [ ] Remove some unnecessary features 
-- [ ] enhence performance: install, dev and build processes
-- [ ] More testing
-- [ ] Supply docs & examples
+- [x] Remove some unnecessary features 
+- [x] enhence performance: install, dev and build processes
+- [x] More testing
+- [x] Supply docs & examples
 ### Q4:Community
-- [ ] fixed bugs
-- [ ] enhencement
+- [x] fixed bugs
+- [x] enhencement
