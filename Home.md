@@ -1,6 +1,6 @@
-Welcome to the ko-script wiki!
+Welcome to the Ko Wiki!
 
-If you are looking for more information on ko-script, please visit our [Roadmap](https://github.com/dtux-kangaroo/ko-script/wiki/Roadmap)
+If you are looking for more information on ko, please visit our Roadmap
 
 We use [Github Project](https://github.com/features/project-management/) to manage iterations, and every project should have five cards：
 * To Do: Every task should be created by opening an issue
